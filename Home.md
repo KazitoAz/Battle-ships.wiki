@@ -1,1 +1,5 @@
-Welcome to the Battle-ships wiki!
+**Welcome to the Battle-ships wiki!**
+**Team**
+**Name:**
+    i) Ang Yu Fan, 101735604
+   ii)
