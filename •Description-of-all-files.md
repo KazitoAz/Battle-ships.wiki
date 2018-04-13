@@ -1,3 +1,4 @@
+## Src:
 * DevelopmentController: Control the players' actions during the deployment phase.
 * DiscoveryController:  The battle phase is handled by the DiscoveryController.
 * EndingGameController: It is responsible for managing the interactions at the end
@@ -24,3 +25,4 @@
 * ShipName: The names of all of the ships in the gam.
 * Tile: Tile knows its location on the grid, if it is a ship and if it has been shot before.
 * TileView: The values that are visable for a given tile.
+## Resource:
