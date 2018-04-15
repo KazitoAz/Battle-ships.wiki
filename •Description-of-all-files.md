@@ -9,6 +9,7 @@
 * HighScoreController: Controls displaying and collecting high score data.Data is saved in a file.
 * MenuController: The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
 * UtilityFunctionS: This includes a number of utility methods for drawing and interacting with the Mouse.
+## Resource:
 * AIHardPlayer: AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destoy all around tiles that have been hit.
 * AIMediumPlayer: The AIMediumPlayer is a type of AIPlayer where it will try and destroy a ship if it has found a ship
 * AIOption: The different AI levels.
@@ -25,4 +26,3 @@
 * ShipName: The names of all of the ships in the gam.
 * Tile: Tile knows its location on the grid, if it is a ship and if it has been shot before.
 * TileView: The values that are visable for a given tile.
-## Resource:
