@@ -26,3 +26,11 @@
 * ShipName: The names of all of the ships in the gam.
 * Tile: Tile knows its location on the grid, if it is a ship and if it has been shot before.
 * TileView: The values that are visable for a given tile.
+### music 
+* error : when program have error ,player will sound that.
+* hit: when hit the ship,player will sound that.
+* lose:when player lose the game,player will sound that.
+* sink:when ship wipe out,player will sound that.
+* SwinGameStart:when player begin the battle_ships,player will sound that.
+* watershot:when the shot miss,player will sound that.
+* winner:when player win the game,player will sound that.
